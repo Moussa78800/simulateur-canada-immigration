@@ -3,7 +3,7 @@ import streamlit as st
 # Configuration de la page
 st.set_page_config(page_title="Simulateur Immigration Canada", page_icon="🇨🇦", layout="centered")
 
-st.title("🇨🇦 Simulateur de Profil d'Immigration Canadienne")
+st.title("Simulateur de Profil d'Immigration Canadienne")
 st.markdown("*Outil éducatif simplifié inspiré des critères d'IRCC. Ne remplace pas un avis juridique officiel.*")
 
 # Création des onglets
